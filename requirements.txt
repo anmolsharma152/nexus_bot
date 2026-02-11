@@ -1,0 +1,7 @@
+python-dotenv
+langchain
+langchain-groq
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary]
+psycopg-pool
