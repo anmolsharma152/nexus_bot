@@ -1,5 +1,14 @@
 # Nexus Bot: Stateful LangGraph Agent
 
+
+## Docs
+
+| Doc | Purpose |
+|-----|---------|
+| **[docs/STATUS.md](./docs/STATUS.md)** | Handoff status |
+| [docs/setup.md](./docs/setup.md) | Setup |
+| [AGENTS.md](./AGENTS.md) | Agent guidance |
+
 A stateful autonomous agent demonstrating **persistence** and **tool calling** using LangGraph and PostgreSQL.
 
 ## Core Features
